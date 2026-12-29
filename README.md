@@ -2,6 +2,10 @@
 
 Jogo de pedra, papel e tesoura feito com HTML, CSS e JavaScript. O jogador escolhe uma opção, o computador sorteia a dele e o placar é atualizado a cada rodada. Vence a partida quem chegar primeiro a 5 vitórias.
 
+## Demo
+
+[Jogue online](https://pedra-papel-tesoura-theta-lime.vercel.app/)
+
 ## Funcionalidades
 
 - Escolha entre pedra, papel e tesoura por botões com ícones
